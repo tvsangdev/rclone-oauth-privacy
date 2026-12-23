@@ -3,37 +3,44 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Privacy policy for the rclone OAuth Setup website.">
-  <title>Privacy Policy | rclone OAuth Setup</title>
+  <meta name="description" content="Privacy policy for the independent rclone Google Drive OAuth configuration.">
+  <title>Privacy Policy | rclone</title>
   <style>
-    *{box-sizing:border-box}body{margin:0;background:#f5f7fb;color:#172033;font:16px/1.7 system-ui,-apple-system,Segoe UI,sans-serif}.wrap{max-width:820px;margin:5vh auto;padding:34px;background:#fff;border:1px solid #e5e9f0;border-radius:18px}h1{line-height:1.2}h2{margin-top:28px;font-size:1.2rem}p,li{color:#475569}a{color:#2455a6}.date{color:#64748b;font-size:.92rem}
+    *{box-sizing:border-box}body{margin:0;background:#f5f7fb;color:#172033;font:16px/1.7 system-ui,-apple-system,Segoe UI,sans-serif}.wrap{max-width:840px;margin:5vh auto;padding:34px;background:#fff;border:1px solid #e5e9f0;border-radius:18px}h1{line-height:1.2}h2{margin-top:26px;font-size:1.2rem}p,li{color:#475569}a{color:#2455a6}.date{color:#64748b;font-size:.92rem}
   </style>
 </head>
 <body>
 <main class="wrap">
-  <p><a href="./">← Back to home</a></p>
+  <p><a href="./">← Back to rclone</a></p>
   <h1>Privacy Policy</h1>
   <p class="date">Effective date: December 23, 2026</p>
-  <p>This Privacy Policy explains how the rclone OAuth Setup website (the “Website”) handles information. The Website is a static informational site for a personal rclone OAuth configuration project.</p>
-  <h2>1. Information collected by this Website</h2>
-  <p>The Website does not provide user accounts, sign-in forms, contact forms, analytics, advertising, or user-submitted content. We do not intentionally collect personal information through the Website.</p>
-  <p>The hosting provider, GitHub Pages, may process standard technical information such as IP address, browser information, and request logs to deliver and protect the Website. Please refer to GitHub’s privacy statement for information about GitHub’s processing.</p>
-  <h2>2. Google OAuth and cloud-storage data</h2>
-  <p>This Website does not request Google OAuth authorization, access Google accounts, or receive Google user data. OAuth authorization and any access or refresh tokens used for cloud-storage connections are handled by the rclone software and the selected cloud-storage provider, according to their own privacy practices and configuration.</p>
-  <p>Do not send passwords, OAuth tokens, or other credentials to the Website or publish them in this repository.</p>
-  <h2>3. Cookies and tracking</h2>
-  <p>The Website itself does not set cookies or use third-party analytics or advertising trackers. GitHub Pages infrastructure may use technical mechanisms necessary for hosting and security.</p>
-  <h2>4. Third-party services</h2>
-  <p>This Website is hosted by GitHub Pages. Links to GitHub, Google, rclone, or other third-party services are governed by the respective provider’s terms and privacy policies. We do not control their data practices.</p>
-  <h2>5. Data security and retention</h2>
-  <p>Because this is a static informational website and does not maintain a user database, we do not store personal user profiles or OAuth credentials. Technical hosting logs, if generated, are managed by the hosting provider under its own policies.</p>
-  <h2>6. Children’s privacy</h2>
-  <p>This Website is not directed to children and does not knowingly collect personal information from children.</p>
-  <h2>7. Changes to this policy</h2>
-  <p>We may update this policy when the Website or its practices change. Updates will be posted on this page with a revised effective date.</p>
-  <h2>8. Contact</h2>
-  <p>For questions about this Website or this policy, open an issue in the <a href="https://github.com/tvsangdev/rclone-oauth-privacy/issues">project’s GitHub repository</a>.</p>
-  <p><a href="./">Back to home</a></p>
+  <p>This policy describes the independent rclone Google Drive OAuth configuration and its informational website (“Website”). It explains what happens to Google user data when a user connects Google Drive to the rclone command-line software.</p>
+  <h2>1. The Website</h2>
+  <p>The Website is a static information page. It has no user accounts, sign-in forms, contact forms, analytics, advertising, or interactive features that collect Google user data. The Website does not receive Google Drive files, Google account information, OAuth access tokens, or refresh tokens.</p>
+  <p>The hosting provider, GitHub Pages, may process standard technical information such as IP addresses, browser information, and request logs to deliver and protect the Website. GitHub handles that information under its own privacy terms.</p>
+  <h2>2. Google user data accessed by rclone</h2>
+  <p>When a user configures rclone to connect to Google Drive and completes Google's OAuth authorization, rclone may access Google Drive data permitted by the OAuth scope selected for that configuration. Depending on the granted scope and the commands the user runs, this can include file names, folder structure, file metadata, and file contents.</p>
+  <p>rclone uses this data solely to carry out user-directed cloud-storage operations, such as listing, uploading, downloading, copying, moving, or synchronizing files. The exact access available depends on the OAuth permissions granted by the user and the rclone configuration.</p>
+  <h2>3. How Google user data is processed and stored</h2>
+  <p>Google Drive data is transferred between Google Drive and the user's device as needed to perform the requested rclone operation. Processing is performed by the rclone software on the user's device and by Google Drive. This Website does not act as a proxy or intermediary for those file transfers.</p>
+  <p>OAuth access and refresh tokens are handled by rclone and stored in the user's local rclone configuration. The user is responsible for securing that device and configuration file. This Website does not collect or store those tokens.</p>
+  <h2>4. Sharing and disclosure</h2>
+  <p>This project does not sell Google user data, share it with advertisers, or disclose it to unrelated third parties. Data is sent to Google Drive as necessary to carry out the operations the user requests. Any sharing settings the user applies to files within Google Drive are controlled by the user through Google Drive.</p>
+  <h2>5. Limited use and prohibited purposes</h2>
+  <p>Google user data is used only to provide and support the user-requested Google Drive file-management features described in this policy. It is not used for advertising, sold to data brokers, or used to train generalized artificial intelligence or machine-learning models. This project does not provide AI image-generation functionality or tools intended to create or distribute non-consensual intimate imagery.</p>
+  <h2>6. Retention and deletion</h2>
+  <p>Files remain in the user's Google Drive or local device according to the user's own actions and settings. OAuth tokens remain in the user's local rclone configuration until the user removes them, revokes access, or changes the configuration. The Website does not maintain a database of Google user data.</p>
+  <h2>7. Revoking access</h2>
+  <p>Users can revoke the application's Google account access through their Google Account security settings. Users can also remove the relevant remote or token from their local rclone configuration. Revoking access may prevent subsequent rclone operations from connecting to Google Drive.</p>
+  <h2>8. Cookies and third-party services</h2>
+  <p>The Website itself does not set cookies or use third-party analytics or advertising trackers. Google Drive and GitHub Pages are third-party services governed by their own terms and privacy policies.</p>
+  <h2>9. Children's privacy</h2>
+  <p>This project is not directed to children and does not knowingly collect personal information from children through this Website.</p>
+  <h2>10. Changes to this policy</h2>
+  <p>This policy may be updated if the project or its data practices change. The updated version and effective date will be posted on this page.</p>
+  <h2>11. Contact</h2>
+  <p>For questions about this independent configuration, open an issue in the <a href="https://github.com/tvsangdev/rclone-oauth-privacy/issues">GitHub repository</a>.</p>
+  <p><a href="./">Back to rclone</a></p>
 </main>
 </body>
 </html>
