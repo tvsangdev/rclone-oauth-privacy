@@ -3,21 +3,26 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Information about the rclone OAuth setup and privacy.">
-  <title>rclone OAuth Setup</title>
+  <meta name="description" content="rclone connects your Google Drive to local file-management workflows, including copy, sync, upload, and download operations.">
+  <title>rclone</title>
   <style>
-    :root{color-scheme:light}*{box-sizing:border-box}body{margin:0;background:#f5f7fb;color:#172033;font:16px/1.65 system-ui,-apple-system,Segoe UI,sans-serif}.wrap{max-width:760px;margin:8vh auto;padding:36px;background:#fff;border:1px solid #e5e9f0;border-radius:18px;box-shadow:0 12px 40px #18233a0c}h1{line-height:1.2;font-size:clamp(2rem,5vw,3rem);margin:0 0 14px}p{color:#475569}.tag{display:inline-block;background:#e9f1ff;color:#2455a6;padding:5px 12px;border-radius:99px;font-size:.85rem;font-weight:650}a{color:#2455a6}footer{margin-top:30px;padding-top:18px;border-top:1px solid #e5e9f0;font-size:.92rem;color:#64748b}
+    :root{color-scheme:light}*{box-sizing:border-box}body{margin:0;background:#f5f7fb;color:#172033;font:16px/1.7 system-ui,-apple-system,Segoe UI,sans-serif}.wrap{max-width:820px;margin:6vh auto;padding:36px;background:#fff;border:1px solid #e5e9f0;border-radius:18px;box-shadow:0 12px 40px #18233a0c}h1{line-height:1.2;font-size:clamp(2rem,5vw,3rem);margin:0 0 12px}h2{font-size:1.2rem;margin:28px 0 8px}p,li{color:#475569}.tag{display:inline-block;background:#e9f1ff;color:#2455a6;padding:5px 12px;border-radius:99px;font-size:.85rem;font-weight:650}a{color:#2455a6}footer{margin-top:30px;padding-top:18px;border-top:1px solid #e5e9f0;font-size:.92rem;color:#64748b}
   </style>
 </head>
 <body>
   <main class="wrap">
-    <span class="tag">Personal project</span>
-    <h1>rclone OAuth Setup</h1>
-    <p>This website provides basic information and privacy details for a personal rclone OAuth configuration project.</p>
-    <p><strong>rclone</strong> is an open-source command-line program for managing files on cloud storage services. This site is not the rclone application and does not provide cloud-storage functionality.</p>
-    <p>OAuth authorization, account access, and token handling are performed by the rclone software and the relevant service provider. This static website does not offer a sign-in form or request Google account credentials.</p>
-    <p>Read our <a href="./privacy.html">Privacy Policy</a> for details about this website.</p>
-    <footer>Independent personal project. Not affiliated with or endorsed by Google or the rclone project.</footer>
+    <span class="tag">Independent personal configuration</span>
+    <h1>rclone</h1>
+    <p><strong>Purpose:</strong> This project provides the OAuth configuration used by the rclone command-line tool to connect a user's Google Drive account to rclone for file-management tasks.</p>
+    <h2>What rclone does</h2>
+    <p>rclone is open-source command-line software for managing files between a computer and cloud-storage services. When configured with Google Drive, users can use rclone commands to list files and, depending on the permissions they grant and the commands they run, upload, download, copy, move, or synchronize files between their computer and Google Drive.</p>
+    <h2>How Google account data is used</h2>
+    <p>When a user authorizes Google Drive, Google provides rclone with the access permitted by the OAuth scope and the user's authorization. rclone uses the Google Drive API to perform the file operations the user requests. File contents and file metadata are processed by rclone on the user's device and by Google Drive as needed to complete those operations.</p>
+    <p>This website is an informational page only. It does not provide a login form, request Google passwords, receive Google Drive files, or collect OAuth access tokens. OAuth credentials are handled by the rclone software and its local configuration on the user's device, not by this website.</p>
+    <h2>Privacy and safety</h2>
+    <p>Google Drive data is used only to provide the file-management operations requested by the user. It is not sold, used for advertising, or used by this project to train generalized AI or machine-learning models. This project does not provide AI image generation or functionality for creating or distributing non-consensual intimate imagery.</p>
+    <p>See the <a href="./privacy.html">Privacy Policy</a> for details about Google user data, storage, sharing, and this website.</p>
+    <footer>This is an independent configuration for the third-party rclone software. It is not the official rclone project and is not affiliated with or endorsed by Google or the rclone maintainers.</footer>
   </main>
 </body>
 </html>
